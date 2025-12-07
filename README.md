@@ -1,2 +1,2 @@
-# JobNotiBackend
-backend for job notification 
+# jobNoti
+backend Application
