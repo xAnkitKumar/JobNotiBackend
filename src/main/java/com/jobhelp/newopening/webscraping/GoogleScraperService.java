@@ -11,7 +11,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.springframework.stereotype.Service;
 
-import com.jobhelp.newopening.service.JobListing;
+import com.jobhelp.newopening.entity.JobListing;
 
 @Service
 public class GoogleScraperService {

@@ -7,7 +7,7 @@ import java.util.Set;
 
 import org.springframework.stereotype.Service;
 
-import com.jobhelp.newopening.service.JobListing;
+import com.jobhelp.newopening.entity.JobListing;
 
 @Service
 public class JobNotificationService {

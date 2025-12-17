@@ -7,6 +7,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 
+import com.jobhelp.newopening.entity.JobListing;
 import com.jobhelp.newopening.entity.VisaJobEntity;
 import com.jobhelp.newopening.webscraping.GoogleScraperService;
 import com.jobhelp.newopening.repository.UserRepository;
