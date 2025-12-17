@@ -1,4 +1,4 @@
-package com.jobhelp.newopening.service;
+package com.jobhelp.newopening.entity;
 
 public class JobListing {
     private String title;

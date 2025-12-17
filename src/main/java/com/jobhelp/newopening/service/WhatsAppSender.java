@@ -3,9 +3,9 @@ package com.jobhelp.newopening.service;
 import org.springframework.stereotype.Service;
 import org.springframework.beans.factory.annotation.Value;
 
+import com.jobhelp.newopening.entity.JobListing;
 import com.twilio.Twilio;
 import com.twilio.rest.api.v2010.account.Message;
-import com.twilio.rest.bulkexports.v1.export.Job;
 import com.twilio.type.PhoneNumber;
 
 @Service
